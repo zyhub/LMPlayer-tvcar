@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/zyhub/LMPlayer-tvcar/releases/latest">
-    <img src="https://img.shields.io/badge/Release-v2.0.0-E53935?style=flat-square" alt="Release v2.0.0" />
+    <img src="https://img.shields.io/badge/Release-v2.0.1-E53935?style=flat-square" alt="Release v2.0.1" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android%20TV%20%2F%20Car%206.0%2B-3DDC84?style=flat-square" alt="Android TV / Car 6.0+" />
   <img src="https://img.shields.io/badge/Protocol-Subsonic%20%2F%20OpenSubsonic-1976D2?style=flat-square" alt="Subsonic / OpenSubsonic" />
@@ -55,7 +55,7 @@
 
 前往本仓库 [**Releases 页面**](https://github.com/zyhub/LMPlayer-tvcar/releases/latest) 下载最新正式版安装包，可通过 U 盘拷贝安装或在设备端直接在线更新：
 
-- **安装包名称**：`LMPlayerTV-v2.0.0-release.apk`
+- **安装包名称**：`LMPlayerTV-v2.0.1-release.apk`
 - **应用包名**：`com.lm.player.tv`
 - **系统要求**：Android 6.0（API 23）及以上智能电视 / 机顶盒 / 车载安卓车机
 - **支持架构**：`arm64-v8a`、`armeabi-v7a`、`x86_64`
