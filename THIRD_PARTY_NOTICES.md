@@ -1,6 +1,6 @@
 # Third-Party Open-Source Software Notices — LMPlayer TV车机版 (Android TV / Automotive)
 
-**Application**: LMPlayer TV车机版 (`com.lm.player.tv`) — Version `2.1.1`
+**Application**: LMPlayer TV车机版 (`com.lm.player.tv`) — Version `2.1.2`
 **Copyright**: Copyright (c) 2026 Zhou (zyhub). All Rights Reserved.
 
 LMPlayer TV车机版 v2.0.0 is proprietary closed-source software. It incorporates the following third-party open-source libraries, whose copyrights, attributions, and license terms are acknowledged below.
