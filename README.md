@@ -48,7 +48,7 @@ LMPlayer TV车机版面向电视、盒子和安卓车机横屏设计，与手机
 
 ## 下载与升级
 
-在 [Releases](https://github.com/zyhub/LMPlayer-tvcar/releases/latest) 下载最新的 `LMPlayerTV-v2.1.3-release.apk`，用 U 盘拷贝或在设备上直接安装即可。
+在 [Releases](https://github.com/zyhub/LMPlayer-tvcar/releases/latest) 下载最新的 `LMPlayerTV-v2.1.4-release.apk`，用 U 盘拷贝或在设备上直接安装即可。
 
 - 系统要求：Android 6.0 及以上（`arm64-v8a` / `armeabi-v7a` / `x86_64`）
 - 应用包名：`com.lm.player.tv`（固定签名，新版本可直接覆盖安装）
